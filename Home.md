@@ -1,1 +1,1 @@
-Welcome to the adam wiki!
+Welcome to the ADAM Wiki.
