@@ -1,0 +1,1 @@
+This wiki page holds the community discussion around variant and genotype formats in ADAM. 
