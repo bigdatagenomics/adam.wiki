@@ -79,3 +79,7 @@ java -Xmx8g $SPARK_JAVA_OPTS -jar $ADAM_JAR transform \
 $INPUT \
 $OUTPUT.bqsr
 ```
+
+### FAQ/Troubleshooting
+
+1) 
