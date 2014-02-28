@@ -18,7 +18,7 @@ If you want to use spot pricing, add `--spot-price` as an option to
 Export the path to your `spark-ec2` script,
 
 ```bash
-export SPARK_EC2_SCRIPT="/path/to/spark-0.7.3/ec2/spark-ec2"   # CHANGE ME
+export SPARK_EC2_SCRIPT="/path/to/spark-0.8.1/ec2/spark-ec2"   # CHANGE ME
 ```
 
 Set up some aliases for commands to the spark ec2 script,
