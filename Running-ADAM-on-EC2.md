@@ -58,7 +58,7 @@ Here's an example script. N.B. this must be *run from the master node*.
 
 ```bash
 #!/bin/sh
-adam_jar="/root/adam-0.5.0-SNAPSHOT.jar"
+adam_jar="/root/adam-0.6.1-SNAPSHOT.jar"
 public_hostname=$(curl http://169.254.169.254/latest/meta-data/public-hostname)
 
 # This is the ephemeral HDFS root. The persistent HDFS root as on port 9010.
@@ -76,7 +76,7 @@ following script. This script also must be *run from the master node*.
 
 ```bash
 #!/bin/sh
-adam_jar="/root/adam-0.5.0-SNAPSHOT.jar"
+adam_jar="/root/adam-0.6.1-SNAPSHOT.jar"
 public_hostname=$(curl http://169.254.169.254/latest/meta-data/public-hostname)
 # Ephemeral HDFS root
 hdfs_root="hdfs://$public_hostname:9000"
