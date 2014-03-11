@@ -73,7 +73,7 @@ DBSNP=/path/to/dbsnp/dbsnp_137.b37.excluding_sites_after_129.sites
 
 java -Xmx8g $SPARK_JAVA_OPTS -jar $ADAM_JAR transform \
 -recalibrate_base_qualities \
--dbsnp_sites $DBSNP
+-known_snps $DBSNP
 -spark_master $MASTER \
 -spark_jar $ADAM_JAR \
 $INPUT \
