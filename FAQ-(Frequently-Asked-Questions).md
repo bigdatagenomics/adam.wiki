@@ -26,7 +26,7 @@ Outlining some questions here, that we've heard people ask before -- feel free t
 
 ## Technical Questions
 
-### What is ```ReferenceMapping```? What is it there? 
+### What is ```ReferenceMapping```? Why is it there? 
 
 ### What's the difference between a 'model' class and a schema defined in Avro? 
 
