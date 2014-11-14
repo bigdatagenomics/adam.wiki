@@ -26,6 +26,10 @@ However, for large files or processing jobs that perform significant computation
 
 ### Do I need to run HDFS with ADAM? 
 
+The [Spark EC2 scripts](http://spark.apache.org/docs/latest/ec2-scripts.html) launch a Spark cluster in EC2 with [HDFS](http://hortonworks.com/hadoop/hdfs/) DataNodes already running on the same nodes as the Spark workers themselves.  Spark itself bundles the Hadoop client libraries, which means that storing your data in HDFS and referencing it when loading RDDs to be transformed using Spark or ADAM transformations should take advantage of the data locality and parallelism that HDFS provides. Most Spark installations  that we've seen in industry or academic settings have also included an HDFS component.
+
+However, you don't technically _need_ HDFS running alongside Spark -- the Hadoop client libraries can load data from ```s3:```-schemed URLs, and the ADAM team has been experimenting with Spark-based solutions for parallel loading of Parquet files from S3 or other object stores directly.  Contact the [adam-developers mailing list](https://groups.google.com/forum/#!forum/adam-developers) if you'd like more information on this latter, experimental project.
+
 ### What file formats can ADAM read? 
 
 ### Where are the ADAM data models? 
@@ -37,6 +41,10 @@ However, for large files or processing jobs that perform significant computation
 ### What's the relationship between ADAM and Avocado? 
 
 ### What coordinate conventions does ADAM assume? 
+
+## Where can I get more help?  
+
+The ADAM team is available by email through the [adam-developers Google Group](https://groups.google.com/forum/#!forum/adam-developers).  Several of us also hang out in IRC in the ```#adamdev``` channel.
 
 ## Technical Questions
 
