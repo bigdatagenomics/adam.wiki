@@ -18,6 +18,12 @@ If you want to extend or incorporate ADAM into a custom project, or write a new 
 
 ### Do I need a Spark cluster to run ADAM commands? 
 
+No! But it helps.
+
+Spark itself has the ability to launch in a [local mode](http://spark.apache.org/docs/latest/programming-guide.html#initializing-spark), which runs the Spark scheduler and executor in a single process on your local machine.  ADAM transformations can run inside this Spark local mode perfectly fine.
+
+However, for large files or processing jobs that perform significant computations, running ADAM on a Spark cluster with more than one node will help (this is the whole point of Spark, after all)! The latest Spark documentation should have information on launching a Spark cluster in a cloud environment e.g. [EC2](http://spark.apache.org/docs/latest/ec2-scripts.html). 
+
 ### Do I need to run HDFS with ADAM? 
 
 ### What file formats can ADAM read? 
