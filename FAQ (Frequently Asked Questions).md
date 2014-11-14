@@ -32,7 +32,15 @@ However, you don't technically _need_ HDFS running alongside Spark -- the Hadoop
 
 ### What file formats can ADAM read? 
 
-### Where are the ADAM data models? 
+ADAM supports loading Parquet-formatted files (containing Avro-schemed data model objects) directly; it also, through the use of several open third-party parsing formats, supports loading data directly from several common bioinformatics formats, although the performance of these formats will often be worse relative to Parquet.
+
+An (incomplete) list of the currently-supported file formats is: 
+* SAM/BAM files for unaligned and aligned read data
+* FASTA and FASTQ files for read and sequence data
+* VCF files for variants and genotypes
+* BED, GTF, and GFF-like files for genomic and sequence annotations
+
+Adding a new file format is easy, please let the dev team know if you'd like to see additional file formats supported natively. 
 
 ### What is Parquet? How is it related to [bioinformatics file format]? 
 
