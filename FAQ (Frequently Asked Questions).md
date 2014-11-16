@@ -48,13 +48,9 @@ Adding a new file format is easy, please let the dev team know if you'd like to 
 
 ### What's the relationship between ADAM and Avocado? 
 
-ADAM (specifically, the ``adam-core`` module) 
-
 ### How do the parts of ADAM depend on each other? 
 
-We have a small figure that should show the arrangement and dependencies between some of the core parts of ADAM: 
-
-
+(insert dependency figure here) 
 
 ### What coordinate conventions does ADAM assume? 
 
