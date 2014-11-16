@@ -48,7 +48,17 @@ Adding a new file format is easy, please let the dev team know if you'd like to 
 
 ### What's the relationship between ADAM and Avocado? 
 
+ADAM (specifically, the ``adam-core`` module) 
+
+### How do the parts of ADAM depend on each other? 
+
+We have a small figure that should show the arrangement and dependencies between some of the core parts of ADAM: 
+
+
+
 ### What coordinate conventions does ADAM assume? 
+
+We have a [wiki page](https://github.com/bigdatagenomics/adam/wiki/Coordinate-Conventions) explaining the design options available when choosing a genomic coordinate convention, and which ones we've chosen. The tl;dr is **"we use 0-based residue coordinates with half-open intervals."**
 
 ## Where can I get more help?  
 
